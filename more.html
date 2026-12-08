@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+  <head>
+     <title>IPBA-TERM 2-ORANGE</title>
+     <style>
+      @import url('https://fonts.googleapis.com/css2?family=Share+Tech&display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0px;
+background-color: #FFD69E ;
+    background-image: linear-gradient(to bottom, #7ea9de, #606ba8)
+   }
+   h1 {
+    margin: 10px; 
+        background-image: linear-gradient(to bottom, #4f6ee8, #4640c7);                            
+     border: 2px solid #31319e;
+     border-radius: 8px;
+     text-align: center;
+        font-family: Fredoka;
+        color: white;
+        text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+   }
+   
+section {
+  margin: 20px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  border: 5px solid #e8f6ff;
+}
+
+    p {
+      font-family: Share Tech;
+    }
+.header {
+  color: #31319e;
+  border-bottom: 3px solid #31319e;
+       font-family: Fredoka;
+}
+
+.navbar {
+            background-color: #eea435;
+            background-image: linear-gradient(to bottom, #4f6ee8, #4640c7);
+            overflow: hidden;
+            border-bottom: 10px solid #31319e;
+        }
+        .navbar-logo img {
+            height: 150px;
+            width: 150px;
+            margin: 5px 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .navdiv {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        }
+
+        .navbar li {
+        list-style: none;
+        display: inline-block;
+        padding-right: 20px;
+        }
+
+        .navbar-nav {
+            min-width: 0;
+            margin: 0;
+            padding: 0 10px 0 0;
+        }
+
+        .navbar-nav img {
+            display: block;
+            width: min(100px, 20vw);
+            height: auto;
+            max-width: 100%;
+        }
+
+        .navbar a {
+        text-decoration: none;
+        color: white;
+        font-family: Share Tech, sans-serif;
+        }
+
+        mark {
+            background-color: white;
+            color: #4f6ee8;
+            text-decoration: bold;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        .sub-sect{
+            border-radius: 8px;
+            border: 3px solid #9fc1e3;
+        }
+
+        .navbar2 {
+            background-image: linear-gradient(to bottom, #4f6ee8, #4640c7);
+            overflow: hidden;
+            border: 5px solid #31319e;
+            display: none;
+        }
+
+        .navbar2 ul {
+            list-style-type: none;
+            margin: 10px;
+            padding: 0px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .navbar2 a {
+          font-size: 25px;
+            text-decoration: none;
+            color: white;
+            display: inline-block;
+            margin: 0px 50px;
+            font-family: Share Tech, sans-serif;
+        }
+
+     </style>
+
+     <script>
+      function onClick() {
+            var show = document.getElementById("nav2");
+            if (show.style.display === "block") {
+                show.style.display = "none";
+            } else {
+                show.style.display = "block";
+            }
+        }
+        
+     </script>
+
+    </head>
+    <body>
+        <nav class="navbar">
+        <div class="navdiv">
+            <div class="navbar-logo">
+                <img src="https://i.ibb.co/NnQHSz9g/Untitled365-20261201163609.png" alt="TLE9PBA Logo">
+            </div>
+            <ul class="navbar-nav">
+                <li><a type="button" onClick="onClick()"><img src="https://i.ibb.co/b5FPY48S/Untitled374-20261201164100.png" width="100px" height="100px"></a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="navbar2" id="nav2">
+      <ul>
+        <li><a href="index.html">Main</a></li>
+        <li><a href="IPBA-Orange.html">Phases</a></li>
+        <li><a href="more.html"><mark>More</mark></a></li>
+      </ul>
+    </section>
+    <p style="opacity: 0; padding-bottom: 30px;">ds</p>
+     <h1>Members and More</h1>
+<section>
+ <h2 class="header"><strong>Group Orange Members:</strong></h2>
+<ul style="font-size: 25px; padding-bottom: 20px; font-family: Share Tech, sans-serif;">
+    <li>Kharl Niño Lisondra - <strong>Leader</strong></li>
+    <li>Nathan Callorina</li>
+    <li>Lexia De Guzman</li>
+    <li>Arreane Cansino</li>
+    <li>Bella Domingo</li>
+    <li>Wade Casiedo</li>
+    <li>Wayne Delachica</li>
+</ul>
+</section>
+<section>
+    <h2 class="header"><strong>Interactive Elements and Why JavaScript is Important:</strong></h2>
+    <p style="font-size: 25px; padding-bottom: 20px;">The interactive elements we made are:</p>
+    <ul style="font-size: 25px; padding-bottom: 20px; font-family: Share Tech, sans-serif;">
+    <li><strong>3-line button</strong> - allows users to easily navigate through the website and access different pages.</li>
+    <li><strong>Collapse & Expand</strong> - enables users to show or hide content on the page.</li>
+    <li><strong>Close-ended Question</strong> - Used as a way to give advice if the user actually experienced it</li>
+</ul>
+    <p style="font-size: 25px; padding-bottom: 20px;">JavaScript is important because it allows us to create an interactive webpage that can respond to user actions, whether it's used for navigation, as a way to entertain users, or more.</p>
+</section>
+<section>
+    <h2 class="header"><strong>References/Sources:</strong></h2>
+    <ul style="font-size: 25px; padding-bottom: 20px; font-family: Share Tech, sans-serif;">
+        <li>Used for Thumbnail 1 - <a href="https://facephi.com/observatory/en/protect-your-company-from-deepfakes/" target="_blank">Deepfake</a></li>
+        <li>Used for Thumbnail 2 - <a href="https://www.businessinsider.com/facebook-redesign-how-to-switch-homepage-2020-4" target="_blank">Facebook Main Menu</a></li>
+        <li>Used for one interactive element - <a href="https://www.w3schools.com/jquery/" target="_blank">W3Schools - jQuery</a></li>
+    </ul>
+</section>
+    </body>
+</html>
